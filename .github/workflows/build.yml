@@ -5,9 +5,8 @@ on:
   workflow_dispatch:
   push:
     paths:
-      - 'EFCardStudio-Android-Offline-Source.zip'
-      - '.github/workflows/build.yml'
-
+  - 'EFCardStudio-Android-Offline-Source-Fixed.zip'
+  - '.github/workflows/build.yml'
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -18,7 +17,7 @@ jobs:
 
       - name: Extract Android project
         run: |
-          unzip -q EFCardStudio-Android-Offline-Source.zip -d source
+          unzip -q EFCardStudio-Android-Offline-Source-Fixed.zip -d source
 
       - name: Setup Java
         uses: actions/setup-java@v4
